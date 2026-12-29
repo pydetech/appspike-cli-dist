@@ -9,7 +9,7 @@ Manage a project's AppSpike Remote Config template from the terminal and CI. For
 With Homebrew, on macOS and Linux:
 
 ```bash
-brew install pydetech/appspike/appspike
+brew install pydetech/tap/appspike
 ```
 
 Without Homebrew, download the file for your system from the [latest release](https://github.com/pydetech/appspike-cli-dist/releases/latest). The program is one file and needs nothing else installed. The [install steps](https://appspike.dev/docs/cli/#install) say how to check the file and put it on your path.
