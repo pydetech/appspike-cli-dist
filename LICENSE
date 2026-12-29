@@ -1,0 +1,42 @@
+AppSpike CLI License Agreement
+
+Copyright (c) 2026 Pyde Technologies LTD. All rights reserved.
+
+This license governs the AppSpike CLI, the command-line program
+"appspike", in every form in which it is distributed (the "CLI").
+
+1. License Grant. Pyde Technologies LTD grants you a limited, worldwide,
+   royalty-free, non-exclusive, non-transferable, revocable license to
+   download, install, and run the CLI on your own computers, servers,
+   and continuous integration systems, including in machine and
+   container images that you use internally, solely for the purpose of
+   accessing AppSpike services.
+
+2. Examples. The examples in this repository's README and in the CLI's
+   documentation may be copied, modified, and used to access AppSpike
+   services.
+
+3. Restrictions. Except as expressly permitted above, you may not, and
+   may not permit others to: (a) redistribute, sublicense, sell, lease,
+   or otherwise transfer the CLI or any part of it; (b) modify,
+   translate, or create derivative works of the CLI; (c) reverse
+   engineer, decompile, or disassemble the CLI, except to the extent
+   such restriction is prohibited by applicable law; (d) use the CLI to
+   build a competing product or service; or (e) remove or obscure any
+   proprietary notices in the CLI.
+
+4. Ownership. The CLI is licensed, not sold. Pyde Technologies LTD
+   retains all right, title, and interest in and to the CLI.
+
+5. Termination. This license terminates automatically if you breach any
+   of its terms. Upon termination you must cease using the CLI and
+   destroy all copies.
+
+6. Disclaimer. THE CLI IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NON-INFRINGEMENT. IN NO EVENT SHALL PYDE TECHNOLOGIES LTD BE LIABLE
+   FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN
+   CONNECTION WITH THE CLI OR ITS USE.
+
+For questions about this license, contact info@pyde.tech.
