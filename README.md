@@ -50,7 +50,7 @@ Without Homebrew, download the latest release again.
    appspike remoteconfig:publish
    ```
 
-The [docs](https://appspike.dev/docs/cli/#commands) list every command and flag.
+The [docs](https://appspike.dev/docs/cli/#commands) list the Remote Config commands and their flags.
 
 ## CI
 
