@@ -104,10 +104,10 @@ Some of these work differently. Read [what works differently](https://appspike.d
 The CLI sends AppSpike:
 
 - **When you sign in:** your computer's name, its operating system and the CLI's version.
-- **When a command ends:** which command ran and how it ended, the organization and project, whether it used a sign-in or a CLI token, the CLI's version, the operating system, and whether you or an AI assistant ran it.
-- **When an AI assistant uses `appspike mcp`:** one record when it connects and one for each tool it calls, with the name of the assistant's program. For a publish, the record also says where the template came from and, if it was held back, why.
+- **When a command ends:** which command ran and how it ended, the organization and project, whether it used a sign-in or a CLI token, the CLI's version, the operating system, and whether you or an AI agent ran it.
+- **When an AI agent uses `appspike mcp`:** one record when it connects and one for each tool it calls, with the name of the agent's program. For a publish, the record also says where the template came from and, if it was held back, why.
 
-These records never contain your name, your files, your template or your conversation with the assistant.
+These records never contain your name, your files, your template or your conversation with the agent.
 
 At most once a day, and only when it runs in a terminal, the CLI asks GitHub for the latest release. GitHub then sees your computer's IP address. This never happens in CI.
 
